@@ -1,1 +1,15 @@
-Welcome to the SWE Group 4 Battleship wiki
+## Welcome to the SWE Group 4 Battleship Wiki
+
+
+
+
+
+
+
+
+
+
+
+
+
+
