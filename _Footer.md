@@ -1,1 +1,1 @@
-If you cant beat em', yeet em'
+[If you cant Yeet em', beat em'](https://github.com/102104276/swe-sem2-battleship-group4/wiki)
