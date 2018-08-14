@@ -1,0 +1,10 @@
+- Images for each ship type
+- Potentially sounds for hits, misses etc
+- (white and red circles, to mark were turns where made)
+- Yellow circles for marking
+- Images for the board
+- Maybe something better than just the default SwinGame font
+- Background music
+- Background images
+- UI interface images
+- Explosion hits
