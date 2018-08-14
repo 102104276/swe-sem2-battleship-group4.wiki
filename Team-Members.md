@@ -1,4 +1,4 @@
-# Team Members:
+# The bois:
 
 * Will Young - 1020909139
 * Tim Keesman - 102120418
