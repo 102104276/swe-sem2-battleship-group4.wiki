@@ -11,6 +11,7 @@ private string _shipName = "Submarine";
 public Ship( string shipName, int shipSize )
 
 {
+
     //Set the ship's name and size.
     _shipName = shipName;
     _shipSize = shipSize;
@@ -20,26 +21,38 @@ public Ship( string shipName, int shipSize )
 - When writing if statements, format as follows:
 
 if(_ship.IsAt(64,64) && variable > 1)
+
 {
+
     //Do something
+
 }
 
 - For loops are ideally done as follows:
 
 int i;
 for(i = 0; i < 50; i ++)
+
 {
+
     //Do something
+
 }
 
 - All in all, a sample for a simple object class would be as follows:
 
 public class Writer
+
 {
+
     private string _prefix = "Not ";
     public Writer(string textToWrite)
+
     {
+
         //Example output: "Not an apple"
         Console.WriteLine(_prefix + textToWrite);
+
     }
+
 }
