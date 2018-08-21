@@ -1,7 +1,8 @@
 * Y axis of mouse when placing battleships is three tiles too low.
-* Moves ship when changing orientation (or pressing any button on the top)
+* Moves ship when changing orientation (or pressing any button on the top).
 * Once the horizontal orientation is selected, it cannot be deselected.
 * Attacking a square you already attacked counts as another shot, even though no shot was made.
-* When easy AI is selected, Hard AI code runs
-* When you lose, player name and score cannot be saved
+* When easy AI is selected, Hard AI code runs.
+* When you lose, player name and score cannot be saved.
+Score is currently 100-shots, should be 100-splashes.
 
