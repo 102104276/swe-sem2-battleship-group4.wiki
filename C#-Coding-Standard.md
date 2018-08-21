@@ -10,7 +10,6 @@ The following is a list of preferred standards to follow when coding the Battles
 
 `public Ship( string shipName, int shipSize )
 {
-
     //Set the ship's name and size.
     _shipName = shipName;
     _shipSize = shipSize;
