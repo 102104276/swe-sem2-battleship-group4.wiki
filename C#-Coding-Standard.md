@@ -1,6 +1,6 @@
 [WIP]
 
-The following is a list of preferred standards to follow when coding the Battleship game:\n
+The following is a list of preferred standards to follow when coding the Battleship game:
 
 - Variable definitions should follow the format as follows when defined as private fields that are not temporary:
 private string _shipName = "Submarine";
