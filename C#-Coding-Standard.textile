@@ -8,7 +8,7 @@ The following is a list of preferred standards to follow when coding the Battles
 - Methods should be formatted as follows, and name capitalisation should follow as well:
 <pre><code>public Ship( string shipName, int shipSize )
 {
-    //Set the ship's name and size.
+    // Set the ship's name and size.
     _shipName = shipName;
     _shipSize = shipSize;
 }</code></pre>
@@ -16,14 +16,14 @@ The following is a list of preferred standards to follow when coding the Battles
 - When writing if statements, format as follows:
 <pre><code>if(_ship.IsAt(64,64) && variable > 1)
 {
-    //Do something
+    // Do something
 }</code></pre>
 
 - For loops are ideally done as follows:
 <pre><code>int i;
 for(i = 0; i < 50; i ++)
 {
-    //Do something
+    // Do something
 }</code></pre>
 
 - All in all, a sample for a simple object class would be as follows:
@@ -32,7 +32,7 @@ for(i = 0; i < 50; i ++)
     private string _prefix = "Not ";
     public Writer(string textToWrite)
     {
-        //Example output: "Not an apple"
+        // Example output: "Not an apple"
         Console.WriteLine(_prefix + textToWrite);
     }
 }</code></pre>
