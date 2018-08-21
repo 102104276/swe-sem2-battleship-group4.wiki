@@ -35,14 +35,12 @@ for(i = 0; i < 50; i ++)
 }</code></pre>
 
 - Avoid making lines too long where viable, especially with comments. Use block comments if single line comments won't fit:
-<pre><code>
-/*
+<pre><code>/*
 It's totally ok to do something like this if you have something that needs
 a whole lot of explaining for it to make any sense. Spaghetti code happens
 sometimes, and it just needs a good explanation for someone else
 to fix it properly.
-*/
-</code></pre>
+*/</code></pre>
 
 - All in all, a sample for a simple object class would be as follows:
 <pre><code>public class Writer
