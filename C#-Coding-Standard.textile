@@ -8,8 +8,8 @@ The following is a list of preferred standards to follow when coding the Battles
 - Comments should be written as follows:
 <pre><code>// This is a comment.
 /*
-  This is a block comment.
-  It has a lot of text!... or at least it can have.
+This is a block comment.
+It has a lot of text!... or at least it can have.
 */
 </code></pre>
 
