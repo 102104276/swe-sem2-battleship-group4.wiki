@@ -5,4 +5,5 @@
 * When easy AI is selected, Hard AI code runs.
 * When you lose, player name and score cannot be saved.
 Score is currently 100-shots, should be 100-splashes.
+* When entering name, only 2 characters are displayed at once, should be 3
 
