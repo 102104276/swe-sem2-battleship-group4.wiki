@@ -13,25 +13,21 @@ The following is a list of preferred standards to follow when coding the Battles
     _shipSize = shipSize;
 }</code></pre>
 
-
 - When writing if statements, format as follows:
-
-if(_ship.IsAt(64,64) && variable > 1)
+<pre><code>if(_ship.IsAt(64,64) && variable > 1)
 {
     //Do something
-}
+}</code></pre>
 
 - For loops are ideally done as follows:
-
-int i;
+<pre><code>int i;
 for(i = 0; i < 50; i ++)
 {
     //Do something
-}
+}</code></pre>
 
 - All in all, a sample for a simple object class would be as follows:
-
-public class Writer
+<pre><code>public class Writer
 {
     private string _prefix = "Not ";
     public Writer(string textToWrite)
@@ -39,4 +35,4 @@ public class Writer
         //Example output: "Not an apple"
         Console.WriteLine(_prefix + textToWrite);
     }
-}
+}</code></pre>
