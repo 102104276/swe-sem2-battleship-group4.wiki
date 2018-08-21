@@ -9,10 +9,13 @@ The following is a list of preferred standards to follow when coding the Battles
 - Methods should be formatted as follows, and name capitalisation should follow as well:
 
 `public Ship( string shipName, int shipSize )
+
 {
+
     //Set the ship's name and size.
     _shipName = shipName;
     _shipSize = shipSize;
+
 }`
 
 - When writing if statements, format as follows:
