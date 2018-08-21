@@ -1,1 +1,0 @@
-* Preview of where warship will be placed on board based off mouse location.
