@@ -63,3 +63,17 @@ leading to the following screens:
 
 **What the user can do:**
 Click on the different menu items to navigate the different screens
+
+**Game Settings**
+![](https://i.imgur.com/rKDndyk.png)
+
+Allows the user to modify specific settings outside of a game
+
+**What the user can do:**
+Modify the different aspects of the program itself
+
+**Options screen**
+Allows the user to modify specific settings during the game
+
+**What the user can do:**
+Modify different in game settings and quit the game itself
