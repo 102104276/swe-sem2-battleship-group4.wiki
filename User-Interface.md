@@ -72,7 +72,7 @@ Allows the user to modify specific settings outside of a game
 **What the user can do:**
 Modify the different aspects of the program itself
 
-**Options screen**
+**Options screen (MUST ADD IMG)**
 Allows the user to modify specific settings during the game
 
 **What the user can do:**
