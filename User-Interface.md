@@ -24,5 +24,10 @@ Mock Up screens:
 
 **Game Main Screen**
 ![](https://i.imgur.com/QK6ILyX.png)
-
+The central screen in the game, allows for navigation through the game, 
+leading to the following screens:
+	- Game Start Screen
+	- Settings Screen 
+	- Scoreboard
+Instructions
 
