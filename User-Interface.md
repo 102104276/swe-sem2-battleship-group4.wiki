@@ -1,7 +1,7 @@
 Mock Up screens:
 
-**Game Start Screen (need to fix)**
-![](https://i.imgur.com/nI1BULJ.png)
+**Game Start Screen**
+![](https://i.imgur.com/iBC59T6.png)
 
 Screen allows you to set the initial position of the ships and the difficulty level of opponent, from this screen you can start the game itself
 
@@ -25,7 +25,7 @@ Where the rules of the game are displayed and how to play the game
 Navigate through the different screens of text
 
 **Game Screen (need to fix)**
-![](https://i.imgur.com/Fu9BM88.png)
+![](https://i.imgur.com/QIYm8Tv.png)
 - Summary of the ships each player has left (and their current health. Enemy ships are hidden until destroyed.)
 - Pause button
 - Next turn
