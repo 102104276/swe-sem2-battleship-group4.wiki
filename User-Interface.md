@@ -24,7 +24,7 @@ Where the rules of the game are displayed and how to play the game
 **What the user can do:**
 Navigate through the different screens of text
 
-**Game Screen (need to fix)**
+**Game Screen**
 ![](https://i.imgur.com/QIYm8Tv.png)
 - Summary of the ships each player has left (and their current health. Enemy ships are hidden until destroyed.)
 - Pause button
@@ -72,7 +72,9 @@ Allows the user to modify specific settings outside of a game
 **What the user can do:**
 Modify the different aspects of the program itself
 
-**Options screen (MUST ADD IMG)**
+**Options screen**
+![](https://i.imgur.com/iBC59T6.png)
+
 Allows the user to modify specific settings during the game
 
 **What the user can do:**
