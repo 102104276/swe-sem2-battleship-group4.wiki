@@ -73,7 +73,7 @@ Allows the user to modify specific settings outside of a game
 Modify the different aspects of the program itself
 
 **Options screen**
-![](https://i.imgur.com/iBC59T6.png)
+![](https://i.imgur.com/1vDYuNc.png)
 
 Allows the user to modify specific settings during the game
 
