@@ -59,7 +59,8 @@ medium AI for opponent
 An enum that sets the different AI levels
 
 **AIPlayer**
-
+The class that calls the different AI level, and is responsible for the actual AI player turn happening
+Uses the selected AI class to fire at coordinates, checking they are valid
 
 **AttackResult**
 Gives the result after a shot has been made, hence checking if there is an opponent's ships at you chosen coordinates
