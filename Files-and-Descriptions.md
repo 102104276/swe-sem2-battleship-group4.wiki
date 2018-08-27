@@ -1,3 +1,5 @@
+**_MAIN FILES_**
+***
 **UtilityFunctions:**
 Screen elements styling and layout
 Such as:
@@ -19,7 +21,7 @@ Example, contained within file is the a method to display settings menu
 **HighScoreController:**
 Saves game data to text file after completion of a round
 ***
-**GameState**
+**GameState:**
 An enum that lists all of the possible states the game can be in, which the program used to display relevant visual information or run specific methods
 ***
 **GameResources:**
@@ -37,40 +39,40 @@ Initialises the core objects used by the program and changes can based on the st
 As well as change the current state of the game, drawing different screens based on what the state of the game is 
 Handling user input different, based on what the state of the game is  
 ***
-**EndingGame**
+**EndingGame:**
 Controls have happens at the end game screen after the game has concluded
 ***
 **DiscoveryController:**
 Handles the attack on a specific co-ordinates for a player
 ***
-**DeploymentController**
+**DeploymentController:**
 Controls the players actions during deployment phase
 ***
 _**./Model Files**_
 ***
-**AIHardPlayer**
+**AIHardPlayer:**
 hard AI for opponent
 ***
-**AIMediumPlayer**
+**AIMediumPlayer:**
 medium AI for opponent
 ***
-**AI option**
+**AI option:**
 An enum that sets the different AI levels
 ***
-**AIPlayer**
+**AIPlayer:**
 The class that calls the different AI level, and is responsible for the actual AI player turn happening
 Uses the selected AI class to fire at coordinates, checking they are valid
 ***
-**AttackResult**
+**AttackResult:**
 Gives the result after a shot has been made, hence checking if there is an opponent's ships at you chosen coordinates
 ***
-**BattleShipsGames**
+**BattleShipsGames:**
 Adds two players to the game, ensures ships are deployed, check if players are destroyed and allows player to take their turns, i.e. shooting and swap players
 ***
-**Direction**
+**Direction:**
 An enum dictating which way the ship can be oriented
 ***
-**ISeaGrid**
+**ISeaGrid:**
 Provides read only data to player, allowing them to see and attack the opponent's grid.
 ***
 **Player:**
@@ -90,13 +92,13 @@ Allows for the change in a sea grid, from the stock sea image asset to a ship im
 Contains information about the ship itself
 i.e. ship name, size number of hits taken and their location
 ***
-**ShipsName**
+**ShipsName:**
 An enum of the different ship names
 ***
-**Tile**
+**Tile:**
 The visual representation of a co-ordinate on the game board
 Has fields about where is it located, if there is a ship on it 
 Has methods about what actions can be assign to it, i.e. shoot it
 ***
-**TileView**
+**TileView:**
 An enum that dictates the different possible state for a tile
