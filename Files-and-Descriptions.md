@@ -51,6 +51,9 @@ Handles the attack on a specific co-ordinates for a player
 Controls the players actions during deployment phase
 ***
 _**./Model Files**_
+
+These files seemed to related purely to the game play aspects of the software, i.e. how do the player take turns, how does the AI run?, etc
+
 ***
 **AIHardPlayer:**
 hard AI for opponent
