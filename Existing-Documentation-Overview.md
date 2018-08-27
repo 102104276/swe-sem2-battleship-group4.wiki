@@ -2,11 +2,11 @@ All the state of each class, there is a description of what it can do
 
 
 All of the methods, (with the expectation of the following:
-	- Some of the methods in the UtilityFunctions File
-	- Some of the methods in the Ship file
-	- Some of the methods in the Player file
-	- One of the methods in AIPlayer
-	- Two of the methods in AIMediumPlayer
+*Some of the methods in the UtilityFunctions File
+*Some of the methods in the Ship file
+*Some of the methods in the Player file
+*One of the methods in AIPlayer
+*Two of the methods in AIMediumPlayer
 )
 
  have a basic description above them, describing at minimum a summary of the method, if not including:
