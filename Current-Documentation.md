@@ -18,6 +18,7 @@ Comments Include:
 Contributors:
 * Includes names of contributors
 
+Summary:
 The current documentation is well implemented in comments throughout the files,
 using a standard and XML type tags based on where and what the comment is about.
 Compared to the comments the readmes and contributors files feel a little underwhelming.
