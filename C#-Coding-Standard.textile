@@ -44,6 +44,7 @@ to fix it properly.
 <pre><code>public class Writer
 {
     private string _prefix = "Not ";
+
     public Writer(string textToWrite)
     {
         // Example output: "Not an apple"
