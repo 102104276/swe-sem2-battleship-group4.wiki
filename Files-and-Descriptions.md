@@ -107,3 +107,112 @@ Has methods about what actions can be assign to it, i.e. shoot it
 ***
 **TileView:**
 An enum that dictates the different possible state for a tile
+
+***
+
+_**MULTIMEDIA ASSETS**_
+***
+**"./Resource/animations"**
+***
+**splash.txt**
+Contains instructions for how the frames of the splash and explosion animations should play out
+***
+**startup.txt**
+The opening animation for SwinGame
+***
+
+**Resources/fonts**
+***
+(list how each of the different fonts are used)
+arial.tff
+cour.tff
+ffaccess.tff
+maven_pro_regular.tff
+***
+_**"./Resources/images"**_
+***
+**deploy.jpg**
+The backdrop image for the deploy screen
+***
+**deploy_button_hl.png**
+The background graphic element for the deploy button
+***
+**deploy_dir_button_horiz.png**
+The direction buttons, which belong to the boarder, with the button moving the horizontal position of the ship being highlighted
+***
+**deploy_dir_button_vert.png**
+The direction buttons, which belong to the boarder, with the button moving the vertical position of the ship being highlighted
+***
+**deploy_play_button.png**
+The image for the play button, that belongs to the boarder deploy button
+
+**deploy_randomize_button.png**
+The image for the randomize button
+
+**discover.png**
+The image for the backdrop of the main game screen, where the player verses an AI opponent 
+
+**explosion.png**
+an image that depicts the different frames of the explosion animation
+
+**fdFile.png**
+An image depicting a basic file icon
+
+**fdFolder.png**
+An image depicting a basic folder icon
+
+**FileDialog_Active.png**
+
+
+**FileDialog_Background.png**
+
+**FileDialog_Inactive.png**
+
+**FileDialog_Scroll.png**
+
+**FileDialog_ScrollSmall.png**
+
+**loader_empty.png**
+Show the load bar image, depicting a state where no resources are loaded
+
+**loader_full.png**
+Show the load bar image, depicting a state where all of the resources are loaded
+
+**main.png**
+The backdrop image for the home screen of the solution
+
+**ship_deploy_horiz_1.png**
+
+**ship_deploy_horiz_2.png**
+
+**ship_deploy_horiz_3.png**
+
+**ship_deploy_horiz_4.png**
+
+**ship_deploy_horiz_5.png**
+
+**ship_deploy_vert_1.png**
+
+**ship_deploy_vert_2.png**
+
+**ship_deploy_vert_3.png**
+
+**ship_deploy_vert_4.png**
+
+**ship_deploy_vert_5.png**
+
+
+**splash.png**
+The image sequence for the splash animation used in the game
+
+**SplashBack.png**
+The backdrop for the solution loading screen
+
+**Swinburne.jpg**
+A standard swinburne logo image
+
+**SwinGameAni.jpg**
+The swingame loading/opening animation img sequence used in the game
+
+**SwinGameAni.png**
+A white background based swingame loading/opening animation img sequence
