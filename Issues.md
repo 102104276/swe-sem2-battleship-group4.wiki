@@ -7,5 +7,5 @@
 Score is currently 100-shots, should be 100-splashes.
 * When entering name, only 2 characters are displayed at once, should be 3
 
-*AI Medium Player has a for statement and an if statement that involve nested brackets. Their format is incorrect. Somewhere.
+* AI Medium Player has a for statement and an if statement that involve nested brackets. Their format is incorrect. Somewhere.
 
