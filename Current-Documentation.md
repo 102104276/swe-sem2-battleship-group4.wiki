@@ -9,7 +9,7 @@ Comments Include:
 * Summary and remarks about each "modules" and "Subs"
 * Comments on what each section of the subs do
 * Commented out / not used code
-* XML style <Summary></Summary> and <remarks></remarks> tags
+* XML style "<Summary></Summary>" and "<remarks></remarks>" tags
 * Comments on what some certain functions / methods do
 * <param name=""></param> to explain certain parameters
 * <returns></returns> tag used for showing what a function returns
