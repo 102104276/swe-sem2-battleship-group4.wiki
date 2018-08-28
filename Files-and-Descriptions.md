@@ -110,9 +110,13 @@ An enum that dictates the different possible state for a tile
 
 ***
 
+_**Resources**_
+**highscores.txt**
+A text file listing the top scores within the game
+
 _**MULTIMEDIA ASSETS**_
 ***
-**"./Resource/animations"**
+**./Resource/animations Files**
 ***
 **splash.txt**
 Contains instructions for how the frames of the splash and explosion animations should play out
@@ -129,7 +133,7 @@ cour.tff
 ffaccess.tff
 maven_pro_regular.tff
 ***
-_**"./Resources/images"**_
+_**./Resources/images Files**_
 ***
 **deploy.jpg**
 The backdrop image for the deploy screen
@@ -163,7 +167,6 @@ An image depicting a basic folder icon
 
 **FileDialog_Active.png**
 
-
 **FileDialog_Background.png**
 
 **FileDialog_Inactive.png**
@@ -182,25 +185,34 @@ Show the load bar image, depicting a state where all of the resources are loaded
 The backdrop image for the home screen of the solution
 
 **ship_deploy_horiz_1.png**
+An image of the 1 length ship place horizontally
 
 **ship_deploy_horiz_2.png**
+An image of the 2 length ship place horizontally
 
 **ship_deploy_horiz_3.png**
+An image of the 3 length ship place horizontally
 
 **ship_deploy_horiz_4.png**
+An image of the 4 length ship place horizontally
 
 **ship_deploy_horiz_5.png**
+An image of the 5 length ship place horizontally
 
 **ship_deploy_vert_1.png**
+An image of the 1 length ship place vertically
 
 **ship_deploy_vert_2.png**
+An image of the 2 length ship place vertically
 
 **ship_deploy_vert_3.png**
+An image of the 3 length ship place vertically
 
 **ship_deploy_vert_4.png**
+An image of the 4 length ship place vertically
 
 **ship_deploy_vert_5.png**
-
+An image of the 5 length ship place vertically
 
 **splash.png**
 The image sequence for the splash animation used in the game
@@ -216,3 +228,22 @@ The swingame loading/opening animation img sequence used in the game
 
 **SwinGameAni.png**
 A white background based swingame loading/opening animation img sequence
+
+_**./Resources/sounds**_
+**error.wav**
+
+**hit.wav**
+
+**horrordrone.mp3**
+
+**lose.wav**
+
+**sink.wav**
+
+**SwinGameStart.ogg**
+
+**SwinGameStart.wav**
+
+**watershot.wav**
+
+**winner.wav**
