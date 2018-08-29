@@ -1,4 +1,4 @@
-_The following is a file and description of all of the .vb files that were contained within the initial project_
+_The following is a file and description of all of the .vb files and multimedia assets that were contained within the initial project_
 
 **_MAIN FILES_**
 ***
@@ -231,19 +231,48 @@ A white background based swingame loading/opening animation img sequence
 
 _**./Resources/sounds**_
 **error.wav**
+used in:
+DeploymentController:
+if the ship placement exceeds the grid, an error sound is played
+
+GameController:
+If you have already taken your shoot for your turn, an error sound is played
+
+GameResources:
+The sound effect is loaded in here
 
 **hit.wav**
+GameController:
+The sound effect is played inside a method name PlayHitSequence, which is run when the player makes a successful hit.
+
+GameResources:
+The sound effect is loaded in here
 
 **horrordrone.mp3**
+The sound file is the background music that plays throughout the duration of the game.
+
+GameLogic:
+The playing of the music is initiated here, before the main game loop
 
 **lose.wav**
+GameController:
+Sound effect is played when Human player looses 
+
+Game Resources:
+File is loaded
 
 **sink.wav**
+GameController:
+Sound effect is player when the ResultOfAttack enum is in GameOver State
 
 **SwinGameStart.ogg**
 
 **SwinGameStart.wav**
 
 **watershot.wav**
+GameController:
+When the player misses a shot, and hits the water; instead of hitting a ship, this sound effect is player
 
 **winner.wav**
+GameController:
+When the human player wins the game, the winner sound effect is player
