@@ -111,7 +111,9 @@ An enum that dictates the different possible state for a tile
 ***
 
 _**Resources**_
+
 **highscores.txt**
+
 A text file listing the top scores within the game
 
 _**MULTIMEDIA ASSETS**_
