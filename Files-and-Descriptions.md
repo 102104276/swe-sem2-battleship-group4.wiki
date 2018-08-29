@@ -148,10 +148,13 @@ _**MULTIMEDIA ASSETS**_
 **./Resource/animations Files**
 ***
 **splash.txt**
+
 Contains instructions for how the frames of the splash and explosion animations should play out
-***
+
 **startup.txt**
+
 The opening animation for SwinGame
+
 ***
 
 **Resources/fonts**
@@ -206,13 +209,23 @@ An image depicting a basic folder icon
 
 **FileDialog_Active.png**
 
+Not used in solution
+
 **FileDialog_Background.png**
+
+Not used in solution
 
 **FileDialog_Inactive.png**
 
+Not used in solution
+
 **FileDialog_Scroll.png**
 
+Not used in solution
+
 **FileDialog_ScrollSmall.png**
+
+Not used in solution
 
 **loader_empty.png**
 
