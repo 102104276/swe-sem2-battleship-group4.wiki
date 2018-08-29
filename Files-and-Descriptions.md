@@ -143,7 +143,7 @@ An enum that dictates the different possible state for a tile
 
 ***
 
-_**Resources**_
+_**./Resources**_
 
 **highscores.txt**
 
@@ -151,7 +151,7 @@ A text file listing the top scores within the game
 
 _**MULTIMEDIA ASSETS**_
 ***
-**./Resource/animations Files**
+**./Resources/animations Files**
 ***
 **splash.txt**
 
@@ -163,13 +163,13 @@ The opening animation for SwinGame
 
 ***
 
-**Resources/fonts**
+**./Resources/fonts**
 ***
-(list how each of the different fonts are used)
-arial.tff
-cour.tff
-ffaccess.tff
-maven_pro_regular.tff
+
+* arial.tff - Used in EndingGameController
+* cour.tff - Used in HighGameScoreController for listing fonts
+* ffaccess.tff - Used in DiscoveryController, MenuController, 
+* maven_pro_regular.tff - Not Used
 
 _**./Resources/images Files**_
 
