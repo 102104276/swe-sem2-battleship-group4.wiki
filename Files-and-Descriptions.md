@@ -1,6 +1,12 @@
 _The following is a file and description of all of the .vb files and multimedia assets that were contained within the initial project_
 
+***
+
 **_MAIN FILES_**
+
+These are the .vb files used in the program that are not part of ./Model folder
+
+***
 
 **UtilityFunctions:**
 
