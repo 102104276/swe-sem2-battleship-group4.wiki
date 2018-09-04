@@ -20,14 +20,14 @@ It has a lot of text!... or at least it can have.
 }</code></pre>
 
 - When writing if statements, format as follows:
-<pre><code>if(_ship.IsAt(64,64) && variable > 1)
+<pre><code>if (_ship.IsAt(64,64) && variable > 1)
 {
     // Do something
 }</code></pre>
 
 - For loops are ideally done as follows:
 <pre><code>int i;
-for(i = 0; i < 50; i ++)
+for (i = 0; i < 50; i ++)
 {
     // Do something
 }</code></pre>
